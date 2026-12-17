@@ -77,7 +77,7 @@ function BeyondEngineering() {
 
         <div className="beyond-quote">
           <span className="beyond-quote-label">// A THOUGHT TO LIVE BY</span>
-          <p>உதிரம் கொடுப்போம், உயிர்களைக் காப்போம்!</p>
+          <p> Let us donate blood and save lives.</p>
           <span className="beyond-quote-translation">
             Let us donate blood and save lives.
           </span>
